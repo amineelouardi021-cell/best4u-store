@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best4U | Sell Premium Digital Accounts</title>
+<meta name="description" content="Best4U sells premium digital accounts including Netflix, Canva Pro, and game accounts with fast Telegram support." />
+<meta name="keywords" content="Netflix accounts, Canva Pro, digital accounts, sell accounts, Best4U" />
+<style>
+:root{--bg:#f8fafc;--text:#0f172a;--card:#ffffff;--primary:#22c55e;--header:#020617} 
+body.dark{--bg:#020617;--text:#e5e7eb;--card:#0f172a;--header:#020617} 
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text)} 
+header{background:var(--header);color:#fff;padding:20px 40px;display:flex;justify-content:space-between;align-items:center} 
+nav a{color:#c7d2fe;margin-left:20px;text-decoration:none} 
+.hero{text-align:center;padding:90px 20px;background:linear-gradient(135deg,#020617,#0f172a);color:#fff} 
+.btn{padding:14px 28px;background:var(--primary);color:#fff;border-radius:12px;text-decoration:none;font-weight:600;display:inline-block;margin-top:25px} 
+.container{max-width:1200px;margin:70px auto;padding:0 20px} 
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px} 
+.feature{background:var(--card);padding:30px;border-radius:16px;box-shadow:0 15px 30px rgba(0,0,0,.08);text-align:center} 
+footer{background:var(--header);color:#94a3b8;text-align:center;padding:30px} 
+.top-controls{display:flex;gap:15px} 
+select,button{padding:8px 12px;border-radius:8px;border:none;font-weight:600}
+</style>
+</head>
+<body>
+<header>
+<h1>Best4U</h1>
+<div class="top-controls">
+<select id="currency" onchange="setCurrency(this.value)">
+<option value="USD">USD</option>
+<option value="MAD">MAD</option>
+</select>
+<button onclick="toggleDark()">🌙</button>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="store.html">Store</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">Contact</a>
+<a href="reviews.html">Reviews</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Sell Premium Digital Accounts</h2>
+<p>Netflix • Canva • Games • Software</p>
+<a class="btn" href="store.html">Visit Store</a>
+</section>
+
+<section class="container">
+<div class="features">
+<div class="feature">Instant delivery</div>
+<div class="feature">Secure & tested accounts</div>
+<div class="feature">24/7 Telegram support</div>
+<div class="feature">Trusted digital store</div>
+</div>
+</section>
+
+<footer>© 2025 Best4U</footer>
+<script>
+function toggleDark(){document.body.classList.toggle('dark')}
+function setCurrency(c){localStorage.setItem('currency',c)}
+</script>
+<!-- Plausible Analytics -->
+<script defer data-domain="best4u.store" src="https://plausible.io/js/script.js"></script>
+</body>
+</html>
+
